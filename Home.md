@@ -20,7 +20,7 @@ If a mod uses Serpentine, you’ll see a simple, neat configuration screen that 
 
 - You can scroll through lots of settings without getting lost
 
-- Nothing reloads or restarts unless absolutely necessary
+- Nothing reloads or restarts unless absolutely necessary or the mod doesn't support live reloading
 
 ## How To Open a Config Screen
 
