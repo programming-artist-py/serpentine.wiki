@@ -66,7 +66,7 @@ Serpentine is just a small configuration toolkit, you make a class and give it s
 
     ``@override``
 
-    ``public void expected() {} // inside here, put for example: this.expect("key", default_value)``
+    ``public void expected() {} // inside here, put for example: this.expect("key", default_value, SyncSide.SIDE)``
 
 3. Register your config inside your ModInitializer:
 
